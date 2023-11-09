@@ -1,6 +1,6 @@
 Welcome to the 497R-Airframe-Design wiki!
 
-This is a dictionary of new terms that I learn as I go through the project.
+This is a dictionary of new terms that I learn while doing the project.
 
 - Coefficient of Drag (2D), cd
 - Coefficient of Lift (2D), cl
