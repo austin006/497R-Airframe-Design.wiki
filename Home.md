@@ -1,6 +1,6 @@
 Welcome to the 497R-Airframe-Design wiki!
 
-This is a dictionary of new terms that I learn while doing the project.
+Dictionary of new terms that I learned.
 
 - Airfoil Chord, c
 - Airfoil Camber
